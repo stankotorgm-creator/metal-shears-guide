@@ -1,0 +1,11 @@
+{
+  "name": "metal-shears-guide",
+  "description": "Reference guide and selection matrix for manual sheet-metal shears",
+  "authors": [
+    "Камышенко Андрей Владимирович, ООО «Станкоторг»"
+  ],
+  "copyright": "Copyright © 2027, Andrei Kamyshenko, OOO Stankotorg",
+  "license": "MIT",
+  "homepage": "https://stankotorg.ru/noznicy-po-metallu.htm",
+  "targetType": "library"
+}
